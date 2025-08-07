@@ -1,0 +1,14 @@
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\bin\Debug\net9.0\HexagonalCubeProject.exe
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\bin\Debug\net9.0\HexagonalCubeProject.deps.json
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\bin\Debug\net9.0\HexagonalCubeProject.runtimeconfig.json
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\bin\Debug\net9.0\HexagonalCubeProject.dll
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\bin\Debug\net9.0\HexagonalCubeProject.pdb
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.AssemblyInfoInputs.cache
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.AssemblyInfo.cs
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.csproj.CoreCompileInputs.cache
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.dll
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\refint\HexagonalCubeProject.dll
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.pdb
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\HexagonalCubeProject.genruntimeconfig.cache
+C:\Users\d.mirzoeva\Desktop\c#\HexagonalCube\CsharpProjects\HexagonalCubeProject\obj\Debug\net9.0\ref\HexagonalCubeProject.dll
